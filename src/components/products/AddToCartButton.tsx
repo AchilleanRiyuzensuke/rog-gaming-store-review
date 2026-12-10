@@ -2,7 +2,7 @@
 "use client";
 
 import { useCartStore } from "@/store/cart";
-import { Product } from "@/data/products";
+import type { Product } from "@/types/product";
 import { useState } from "react";
 
 type Props = {

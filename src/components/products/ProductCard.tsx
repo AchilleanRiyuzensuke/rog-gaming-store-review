@@ -1,7 +1,8 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Product, formatPrice } from "@/data/products";
+import type { Product } from "@/types/product";
+import { formatPrice } from "@/data/products";
 
 type ProductCardProps = {
   product: Product;
